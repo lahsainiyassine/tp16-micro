@@ -66,9 +66,3 @@ Puis ouvrir `http://localhost:3000`.
 
 ### 3. Tests Jest / React Testing Library et build de production
 ![Tests et build TP 16](docs/screenshots/03-tests-et-build.png)
-
-## Capture d'écran d'exécution
-
-Commande exécutée : `npm run build`
-
-![Capture d'exécution - tp16-micro](screenshots/execution.png)
